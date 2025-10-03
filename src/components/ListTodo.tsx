@@ -18,7 +18,7 @@ const ListTodo: React.FC<Props> = ({ todos, dispatch }) => {
             <div className="flex flex-col justify-center items-center">
               <img src={noTask} alt="Notes" className="w-60 h-60 mt-28" />
               <div className="flex flex-col justify-center items-center text-center">
-                <h1>Add new task to stay on top of things! ✨</h1>
+                <h1>Add new tasks to stay on top of things! ✨</h1>
                 <h1 className="text-gray-500">Anything you have in mind</h1>
               </div>
             </div>
